@@ -142,29 +142,29 @@ footer b{color:var(--soft);font-weight:600}
 
 <section id="videos"><div class="wrap">
  <h2>Elige tu vídeo</h2>
- <p class="sub">El corto, si tienes tres minutos. El completo, si quieres ver el CRM entero, pantalla a pantalla. Lo que ves es un caso real: el CRM ya en uso en una empresa de intermediación hipotecaria, enseñado con datos ficticios. Para tu negocio lo adaptamos rápido, con tus fases, tus tareas y tus documentos.</p>
+ <p class="sub">El corto, un resumen de cada pantalla en menos de tres minutos. El completo, si quieres ver el CRM entero, pantalla a pantalla. Lo que ves es un caso real: el CRM ya en uso en una empresa de intermediación hipotecaria, enseñado con datos ficticios. Para tu negocio lo adaptamos rápido, con tus fases, tus tareas y tus documentos.</p>
  <div class="cards">
   <article class="card">
    <div class="media">
     <video id="vc" src="corto.mp4" poster="poster-corto.jpg" preload="none" playsinline></video>
     <button class="play" id="pc" type="button" aria-label="Ver el vídeo corto aquí"><b><i data-lucide="play"></i></b></button>
-    <span class="dur" id="dc"><i data-lucide="clock"></i>2:39</span>
+    <span class="dur" id="dc"><i data-lucide="clock"></i>2:18</span>
    </div>
    <div class="body">
     <h3>Vídeo corto</h3>
-    <p>Lo esencial en menos de tres minutos: cómo avanza una operación fase a fase, qué pide cada fase para avanzar, las tareas que se crean solas, un documento firmado que se revisa solo, WhatsApp, alertas, conclusiones a tu medida, conexiones y clientes que entran solos desde tu web.</p>
+    <p>Un resumen de cada pantalla en menos de tres minutos. Sobre todo el Control de operaciones, donde ves cada proceso en su fase; y además una operación que avanza sola al subir el documento firmado, lo que pide cada fase, WhatsApp, la vista 360 del cliente, alertas, paneles, informes, conclusiones a tu medida, el mapa, conexiones y clientes que entran solos desde tu web.</p>
     <div class="cta">
      <button class="btn p" id="bc" type="button"><i data-lucide="play"></i>Ver aquí</button>
      <a class="btn s" href="corto.mp4" download="Spigas CRM - Video corto.mp4"><i data-lucide="download"></i>Descargar</a>
     </div>
-    <span class="hint">32 MB · se ve aquí o se descarga</span>
+    <span class="hint">26 MB · se ve aquí o se descarga</span>
    </div>
   </article>
   <article class="card">
    <div class="media">
     <video id="vl" src="completo.mp4" poster="poster-completo.jpg" preload="none" playsinline></video>
     <button class="play" id="pl" type="button" aria-label="Ver el vídeo completo aquí"><b><i data-lucide="play"></i></b></button>
-    <span class="dur" id="dl"><i data-lucide="clock"></i>11:24</span>
+    <span class="dur" id="dl"><i data-lucide="clock"></i>11:31</span>
    </div>
    <div class="body">
     <h3>Vídeo completo</h3>
@@ -173,7 +173,7 @@ footer b{color:var(--soft);font-weight:600}
      <button class="btn p" id="bl" type="button"><i data-lucide="play"></i>Ver aquí</button>
      <a class="btn s" href="completo.mp4" download="Spigas CRM - Video completo.mp4"><i data-lucide="download"></i>Descargar</a>
     </div>
-    <span class="hint">94 MB · se ve aquí o se descarga</span>
+    <span class="hint">95 MB · se ve aquí o se descarga</span>
    </div>
   </article>
  </div>
@@ -213,12 +213,12 @@ footer b{color:var(--soft);font-weight:600}
 <script>
 {
  const caps = [
-  ['0:13', 90, 'Tu día y tu cartera', 'El inicio de cada uno y el Control de operaciones, el centro de todo', '#2F80ED'],
-  ['1:42', 170, 'Cada operación, de principio a fin', 'Fases, tareas obligatorias, documentos, correo y WhatsApp', '#14B8A6'],
-  ['4:33', 131, 'Vista 360 de todo', 'Cada ficha de un vistazo, enlazada con todo, y operaciones desde cualquier punto', '#60A5FA'],
-  ['6:44', 47, 'Nada se queda atrás', 'Alertas, tareas y agenda del equipo', '#2DD4BF'],
-  ['7:31', 136, 'Datos para decidir', 'Vistas, búsqueda, informes, paneles, conclusiones y mapa, a tu medida', '#7DD3FC'],
-  ['9:46', 99, 'Hecho a tu medida', 'Avisos, campos, documentos, permisos, flujos y conexiones con tus sistemas y tus webs', '#818CF8']
+  ['0:13', 89, 'Tu día y tu cartera', 'El inicio de cada uno y el Control de operaciones, el centro de todo', '#2F80ED'],
+  ['1:42', 172, 'Cada operación, de principio a fin', 'Fases, tareas obligatorias, documentos, correo y WhatsApp', '#14B8A6'],
+  ['4:34', 132, 'Vista 360 de todo', 'Cada ficha de un vistazo, enlazada con todo, y operaciones desde cualquier punto', '#60A5FA'],
+  ['6:46', 47, 'Nada se queda atrás', 'Alertas, tareas y agenda del equipo', '#2DD4BF'],
+  ['7:33', 140, 'Datos para decidir', 'Vistas, búsqueda, informes, paneles, conclusiones y mapa, a tu medida', '#7DD3FC'],
+  ['9:53', 98, 'Hecho a tu medida', 'Avisos, campos, documentos, permisos, flujos y conexiones con tus sistemas y tus webs', '#818CF8']
  ];
  const tot = caps.reduce((s, c) => s + c[1], 0);
  const mmss = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
